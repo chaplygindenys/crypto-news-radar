@@ -1,0 +1,5 @@
+{
+"rss": [
+{ "name": "HN Frontpage (test)", "url": "https://hnrss.org/frontpage", "intervalSec": 120, "enabled": true }
+]
+}
